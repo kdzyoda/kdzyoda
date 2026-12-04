@@ -89,6 +89,9 @@
 ---
 
 ![GitHub top language](https://img.shields.io/github/languages/top/kdzyoda/coding-stuff)
-![GitHub top language](https://img.shields.io/github/languages/top/kdzyoda/tzuyu-bot)
+![GitHub top language](https://img.shields.io/github/languages/top/kdzyoda/DAZHAVERSEBOT)
 ![GitHub top language](https://img.shields.io/github/languages/top/kdzyoda/SITeS)
+![GitHub top language](https://img.shields.io/github/languages/top/kdzyoda/Clinic-Appointment-and-Patient-Records-System-Backend)
+![GitHub top language](https://img.shields.io/github/languages/top/kdzyoda/IT109-FVJK1-BIGARAN-COGTAS-DUQUESA)
+![GitHub top language](https://img.shields.io/github/languages/top/kdzyoda/duquesa-nuxt-activity2)
 ![visitors](https://visitor-badge.laobi.icu/badge?page_id=kdzyoda.kdzyoda&left_color=blue&right_color=green)
