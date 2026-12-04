@@ -89,7 +89,7 @@
 ---
 
 ![GitHub top language](https://img.shields.io/github/languages/top/kdzyoda/coding-stuff)
-![GitHub top language](https://img.shields.io/github/languages/top/kdzyoda/DAZHAVERSEBOT)
+![GitHub top language](https://img.shields.io/github/languages/top/kdzyoda/ITE18ACTIVITY)
 ![GitHub top language](https://img.shields.io/github/languages/top/kdzyoda/SITeS)
 ![GitHub top language](https://img.shields.io/github/languages/top/kdzyoda/Clinic-Appointment-and-Patient-Records-System-Backend)
 ![GitHub top language](https://img.shields.io/github/languages/top/kdzyoda/IT109-FVJK1-BIGARAN-COGTAS-DUQUESA)
